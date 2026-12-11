@@ -5,7 +5,7 @@ import com.emeraldwill.EmeraldWill;
 import com.emeraldwill.data.LanternCaps;
 import com.emeraldwill.data.LanternData;
 import com.emeraldwill.net.Net;
-import net.minecraft.damagesource.DamageSource;
+import net.minecraft.world.damagesource.DamageSource;
 import net.minecraft.network.chat.Component;
 import net.minecraft.server.level.ServerPlayer;
 import net.minecraft.sounds.SoundEvents;
