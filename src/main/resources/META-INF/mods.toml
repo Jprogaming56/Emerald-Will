@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="emeraldwill"
+version="1.0.0"
+displayName="Emerald Will"
+authors="Lazeybones"
+description='''
+A willpower-driven power ring mod. The ring cannot be crafted: it chooses the player
+who holds their ground in the face of fear. Wield it to shape hard-light constructs.
+'''
+
+[[dependencies.emeraldwill]]
+    modId="forge"
+    mandatory=true
+    versionRange="[47,)"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.emeraldwill]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="[1.20.1,1.21)"
+    ordering="NONE"
+    side="BOTH"

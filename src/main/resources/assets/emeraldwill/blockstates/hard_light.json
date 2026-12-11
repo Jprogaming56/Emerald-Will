@@ -1,0 +1,10 @@
+{
+  "variants": {
+    "fading=false": {
+      "model": "emeraldwill:block/hard_light"
+    },
+    "fading=true": {
+      "model": "emeraldwill:block/hard_light_fading"
+    }
+  }
+}
